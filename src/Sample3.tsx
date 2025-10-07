@@ -11,7 +11,7 @@ const sample3 = () => {
   };
 
   useEffect(() => {
-    console.log("모든 div DOM:", boxes);
+    console.log("모든 div DOM 돔:", boxes);
     // boxes[0], boxes[1], boxes[2] ... 각각 div DOM 객체
   }, []);
 
